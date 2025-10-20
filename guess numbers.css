@@ -1,0 +1,233 @@
+body{
+    background: linear-gradient(135deg,#c1e7f9,50%,#f4ecc3 100%);
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    font-family: 'Segoe UI',Arial,sans-serif;
+}
+
+#heading{
+    display:inline-block;
+    border:none;
+    padding: 12px 38px;
+    background-color:#fff;
+    color:#3156c9;
+    border-radius: 2rem;
+    font-weight:bold;
+    letter-spacing:1px;
+    box-shadow: 0 3px 12px 
+    rgba(49,86,201,0.08);
+    }
+
+    #setheading{
+        text-align: center;
+        margin-top:2rem;
+        margin-bottom:2rem;
+
+    }
+
+    #guess{
+        background-color:#fff;
+        display: inline-block;
+        border:none;
+        text-align: center;
+        flex-direction: column;
+        text-align: center;
+        min-height: 370px;
+        margin-top: 48px;
+        border-radius: 1.3rem;
+        box-shadow: 0 10px 38px 
+        rgba(49,86,201,0.12);
+        padding: 2.2rem 2.2rem 2.3rem 2.3rem;
+        position:relative;
+        
+    }
+
+    #main{
+        text-align:center;
+
+    }
+
+    #button{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        
+    }
+
+    #guessinput{
+        width: 97%;
+        background-color: #eaf6ff;
+        font-size: 1.15rem;
+        padding: 13px 10px;
+        display: block;
+        margin: 0 auto;
+        outline: none;
+        transition: border 0.3s;
+        font-weight:500;
+        border-radius: 0.70rem;
+        border:2px solid #40c9a2
+        
+        
+    }
+    #guessinput:focus{
+        border:2px solid #ffb74d;
+    }
+
+
+    #submit{
+        width: 100%;
+        text-align:center;
+        margin:0 auto;
+        margin-right: 13%;
+        border-radius: 0.7rem;
+        background-color: #24ce60;
+        color:white;
+        font-size: 1.18rem;
+        font-weight:bold;
+        padding: 13px 0 11px 0;
+        border:none;
+        cursor:pointer;
+        transition: background 0.1s;
+        box-shadow: 0 2px 8px 
+        rgba(36,206, 96,0.115);
+
+    }
+    #submit:hover:enabled{
+        background-color:#23b158;
+    }
+    
+    #start{
+        border: none;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+        border-radius:0.8rem;
+        padding: 0.6rem 1.1rem;
+        background-color:#ffb74d;
+        color:white;
+        font-size: 1.11rem;
+        box-shadow: 0 3 px 10px 
+        rgba(255, 183,77,0.15);
+        letter-spacing: 0.5px;
+    }
+
+
+    #thinking h1{
+        color:#3455d5;
+        margin-bottom:1.2rem;
+        margin-top:0.2rem;
+        font-weight: 500;
+
+    }
+
+    #thinking p{
+        color:#656565;
+        font-size: 1.10rem;
+        margin-top: 0.2rem;
+        margin-bottom: 1.2rem;
+        font-weight:500;
+
+    }
+    #attempt{
+        color:#3455d5;
+        font-size:1.08rem;
+        margin-top:0.7rem;
+        margin-bottom: 0.2rem;
+        letter-spacing:0.3px;
+        text-align:center;
+        font-weight:bold;
+    }
+
+    #button{
+        display:flex;
+        flex-direction:column;
+        gap:17px;
+        margin-bottom: 20px;
+        margin-top: 30px;
+        
+
+    }
+    #startattempt{
+        margin-top: 0.2rem;
+    }
+
+    @media (max-width: 600px) {
+    #setheading {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    #heading {
+        font-size: 1.09rem;
+        padding: 6px 12px;
+        border-radius: 1.1rem;
+    }
+
+    #guess {
+        min-width: unset;
+        width: 97%;
+        padding: 1.1rem 0.7rem 1.3rem 0.7rem;
+        border-radius: 1rem;
+        box-shadow: 0 4px 18px rgba(49,86,201,0.14);
+    }
+
+    #thinking h1 {
+        font-size: 1.09rem;
+        margin-bottom: 0.15em;
+    }
+    #thinking p {
+        font-size: 0.96rem;
+        margin-bottom: 0.8em;
+    }
+
+    #guessinput {
+        width: 99%;
+        font-size: 1.01rem;
+        padding: 10px 4px;
+        border-radius: 0.5rem;
+    }
+
+    #submit {
+        font-size: 1.09rem;
+        padding: 10px 0;
+        border-radius: 0.5rem;
+    }
+
+    #start {
+        font-size: 1.03rem;
+        padding: 0.41em 0.6em;
+        border-radius: 0.55rem;
+    }
+
+    #attempt {
+        font-size: 0.97rem;
+        margin-top: 0.5em;
+    }
+    }
+
+    #playagain{
+        display:none;
+        width:100;
+        margin: 19px auto 0 auto;
+        padding: 12px 0;
+        background-color: #ffb74d;
+        color:white;
+        font-size: 1.12rem;
+        font-weight: bold;
+        border:none;
+        border-radius: 0.70rem;
+        box-shadow: 0 2px 8px
+        rgba(255,183,77,0.13);
+        cursor:pointer;
+        transition: background 0.18s,transform 0.13s;
+        letter-spacing: 0.3px;
+
+    }
+    #palyagain:hover,
+    #playagain:focus-visible{
+        background-color: #ff9800;
+        transform: none;
+        outline:none;
+        
+    }
